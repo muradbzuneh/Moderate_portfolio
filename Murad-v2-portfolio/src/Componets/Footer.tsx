@@ -40,28 +40,6 @@ const Footer = () => {
   return (
     <footer id="footer"className="border-t border-slate-200 dark:border-slate-800 py-6 mt-4">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 md:flex-row md:justify-between">
-        <p className="text-sm text-slate-500 dark:text-slate-400 font-medium">
-          © {new Date().getFullYear()} Murad Bzuneh. All rights reserved.
-        </p>
-        <div className="flex flex-col gap-3 text-sm font-medium text-slate-500 dark:text-slate-400">
-          <motion.a
-            href="mailto:muradbzuneh@gmail.com"
-            whileHover={{ x: 3 }}
-            className="flex items-center gap-2.5 transition-colors hover:text-red-500"
-          >
-            <SiGmail className="h-[17px] w-[17px] text-red-500" />
-            <span>muradbzuneh@gmail.com</span>
-          </motion.a>
-        
-          <motion.a
-            href="tel:+251960851651"
-            whileHover={{ x: 3 }}
-            className="flex items-center gap-2.5 transition-colors hover:text-green-500"
-          >
-            <FaPhoneAlt className="h-4 w-4 text-green-500" />
-            <span>+251 960 851 651</span>
-          </motion.a>
-        </div>
         <div className="flex items-center gap-4">
           {socials.map((social) => (
             <motion.a
@@ -78,6 +56,30 @@ const Footer = () => {
             </motion.a>
           ))}
         </div>
+
+        <div className="flex flex-col gap-3 text-sm font-medium text-slate-500 dark:text-slate-400">
+          <motion.a
+            href="mailto:muradbzuneh@gmail.com"
+            whileHover={{ x: 3 }}
+            className="flex items-center gap-2.5 transition-colors hover:text-red-500"
+          >
+            <SiGmail className="h-[17px] w-[17px] text-red-500" />
+            <span>muradbzuneh@gmail.com</span>
+          </motion.a>
+
+          <motion.a
+            href="tel:+251960851651"
+            whileHover={{ x: 3 }}
+            className="flex items-center gap-2.5 transition-colors hover:text-green-500"
+          >
+            <FaPhoneAlt className="h-4 w-4 text-green-500" />
+            <span>+251 960 851 651</span>
+          </motion.a>
+        </div>
+
+        <p className="text-sm text-slate-500 dark:text-slate-400 font-medium">
+          © {new Date().getFullYear()} Murad Bzuneh. All rights reserved.
+        </p>
       </div>
     </footer>
   );
