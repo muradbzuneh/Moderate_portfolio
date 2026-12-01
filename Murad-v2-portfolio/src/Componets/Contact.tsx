@@ -1,6 +1,5 @@
 import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
-import Footer from "./Footer";
 import { useScrollAnimation } from "../hooks/useScrollAnimation";
 import { motion, AnimatePresence } from "framer-motion";
 import { HiMail, HiUser, HiPaperAirplane } from "react-icons/hi";
@@ -172,7 +171,7 @@ const Contact = () => {
           </motion.div>
         </div>
       </section>
-      <Footer />
+     
     </>
   );
 };

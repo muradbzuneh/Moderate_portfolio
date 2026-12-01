@@ -8,7 +8,7 @@ const ROLES = [
   "Fullstack Engineer",
   "Frontend Developer",
   "Backend Developer",
-  "UI/UX Engineer",
+  "AI integration",
   "Mobile App Developer",
 ];
 
@@ -190,7 +190,7 @@ export function Hero() {
         <motion.a
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          href="#contact"
+          href="#footer"
           className="rounded-xl border-2 border-slate-300 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-400 px-7 py-3.5 text-sm sm:text-base font-semibold text-slate-800 dark:text-slate-200 hover:text-cyan-600 dark:hover:text-cyan-400 transition-all backdrop-blur-sm"
         >
           Let's Connect

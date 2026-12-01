@@ -26,7 +26,7 @@ const Navbar = () => {
     { name: "Credentials", href: "#credentials" },
     { name: "Skills", href: "#skills" },
     { name: "Projects", href: "#projects" },
-    { name: "Contact", href: "#contact" },
+    { name: "Contact", href: "#footer" },
   ];
 
   return (
@@ -98,7 +98,7 @@ const Navbar = () => {
             <motion.a
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              href="#contact"
+              href="#footer"
               className="flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 transition-all"
             >
               <span>Let's Talk</span>
@@ -153,7 +153,7 @@ const Navbar = () => {
               ))}
               <li className="pt-4 mt-2 border-t border-slate-200 dark:border-slate-800">
                 <a
-                  href="#contact"
+                  href="#footer"
                   onClick={() => setIsMenuOpen(false)}
                   className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 font-bold text-center shadow-lg shadow-cyan-500/30"
                 >
