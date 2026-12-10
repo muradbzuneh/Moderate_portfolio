@@ -41,26 +41,7 @@ export const About = () => {
           <div className="w-20 h-1.5 bg-cyan-400 rounded-full" />
         </div>
 
-        <div className="grid gap-6 sm:gap-8 md:grid-cols-3 mb-8">
-          {stats.map((item, index) => (
-            <motion.div
-              key={item.title}
-              initial={{ opacity: 0, y: 30 }}
-              animate={isVisible ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-              transition={{ duration: 0.6, delay: index * 0.2 }}
-              whileHover={{ y: -6, scale: 1.02 }}
-              className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-6 sm:p-8 shadow-xl shadow-cyan-500/5 hover:border-cyan-500/50 transition-all"
-            >
-              <div className="mb-4">{item.icon}</div>
-              <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">
-                {item.title}
-              </h3>
-              <p className="text-sm text-slate-600 dark:text-slate-400 whitespace-pre-line leading-relaxed">
-                {item.desc}
-              </p>
-            </motion.div>
-          ))}
-        </div>
+        
 
         <motion.div
           initial={{ opacity: 0, y: 30 }}

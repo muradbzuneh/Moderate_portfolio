@@ -169,19 +169,19 @@ export const projects: ProjectItem[] = [
     },
   },
   {
-    title: "Estud",
+    title: "Bekise",
     category: "Campus Management Platform",
     description:
-      "A full-stack campus management platform that centralizes student services including announcements, cafeteria reservations, and a marketplace. Implements authentication, role-based authorization, and scalable architecture with a clean, user-friendly interface.",
+      "A full-stack student marketplace that makes everyday shopping more affordable by connecting students to buy, sell, and exchange new and second-hand products. Includes a managed listing and transaction process, product discovery, and a Lost & Found service.",
     highlights: [
-      "Centralizes campus announcements, cafeteria reservations, and a student marketplace",
-      "Implements authentication and role-based authorization across student services",
-      "Built on the MERN stack (MongoDB, Express, React, Node.js) with Tailwind CSS",
+      "Enables students to buy, sell, and exchange affordable new and second-hand products",
+      "Provides a Lost & Found service to help students recover misplaced belongings",
+      "Built with the MERN stack (MongoDB, Express, React, Node.js) and Tailwind CSS",
     ],
     tech: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
     github: "https://github.com/muradbzuneh/Estud",
     live: "https://estud-v-2-9clb.vercel.app/",
-    image: "/estud-banner.jpg",
+    image: "/Bekise-banner.png",
     theme: {
       accent: "#3b82f6",
       accentSecondary: "#f97316",
