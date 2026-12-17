@@ -176,9 +176,9 @@ export const projects: ProjectItem[] = [
     highlights: [
       "Enables students to buy, sell, and exchange affordable new and second-hand products",
       "Provides a Lost & Found service to help students recover misplaced belongings",
-      "Built with the MERN stack (MongoDB, Express, React, Node.js) and Tailwind CSS",
+      "Built with the Modern stack (nextjs, Express, React,) and Tailwind CSS and has its own mobile app built on reactNative typescript",
     ],
-    tech: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
+    tech: ["React", "NextJS", "Express", "Neon", "Tailwind CSS"],
     github: "https://github.com/muradbzuneh/Estud",
     live: "https://estud-v-2-9clb.vercel.app/",
     image: "/Bekise-banner.png",

@@ -91,7 +91,7 @@ export const credentials: CredentialItem[] = [
     subtitle: "Wollo University — Fullstack Engineer",
     description:
       "Software Engineering studies at Wollo University paired with 3+ years building full-stack web apps, relational/NoSQL databases, REST APIs, and Dockerized deployments.",
-    image: "/hero.png",
+    image: "/wu-logo.png",
     tags: ["Wollo University", "Full-Stack CV", "PostgreSQL", "Docker"],
     icon: HiAcademicCap,
     links: [
