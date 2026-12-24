@@ -1,27 +1,8 @@
 import { useScrollAnimation } from "../hooks/useScrollAnimation";
 import { motion } from "framer-motion";
-import { HiAcademicCap, HiBriefcase, HiUser } from "react-icons/hi";
 
 export const About = () => {
   const { ref, isVisible } = useScrollAnimation(0.1);
-
-  const stats = [
-    {
-      icon: <HiAcademicCap className="text-cyan-500 dark:text-cyan-400 text-3xl" />,
-      title: "Education",
-      desc: "Software Engineering\nWollo University",
-    },
-    {
-      icon: <HiBriefcase className="text-cyan-500 dark:text-cyan-400 text-3xl" />,
-      title: "Experience",
-      desc: "3+ Years Building\n6+ Deployed Full-Stack Apps",
-    },
-    {
-      icon: <HiUser className="text-cyan-500 dark:text-cyan-400 text-3xl" />,
-      title: "Core Focus",
-      desc: "End-to-End Architecture,\nAPIs & Responsive UI",
-    },
-  ];
 
   return (
     <section
