@@ -149,6 +149,7 @@ export const projects: ProjectItem[] = [
     ],
     tech: ["React", "TypeScript", "Express", "tRPC", "Drizzle ORM", "Tailwind CSS"],
     github: "https://github.com/muradbzuneh/wahat-alyarmook",
+    live: "https://wahat-alyarmook.vercel.app",
     image: "/wahat-alyarmook-banner.png",
     theme: {
       accent: "#168e88",
@@ -179,7 +180,7 @@ export const projects: ProjectItem[] = [
     ],
     tech: ["React", "NextJS", "Express", "Neon", "Tailwind CSS"],
     github: "https://github.com/muradbzuneh/Estud",
-    live: "https://estud-v-2-9clb.vercel.app/",
+    live: "https://bekise.vercel.app/",
     image: "/Bekise-banner.png",
     theme: {
       accent: "#3b82f6",

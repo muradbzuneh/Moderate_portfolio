@@ -64,7 +64,7 @@ export const credentials: CredentialItem[] = [
     tags: ["Microsoft AI-200", "Azure AI", "Cloud Solutions", "AppFactory"],
     icon: HiChip,
     links: [
-      { label: "View Allocation", href: "/microsoft-ai200-track.png" },
+      { label: "View Allocation", href: "/microsoft-ai-200.png" },
     ],
   },
   {
