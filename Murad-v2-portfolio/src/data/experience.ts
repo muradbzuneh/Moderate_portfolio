@@ -60,7 +60,7 @@ export const credentials: CredentialItem[] = [
     subtitle: "AppFactory Academy — Azure AI Cloud",
     description:
       "Awarded Coordinator Direct Assignment to the official Microsoft AI-200 track (Developing AI Cloud Solutions on Azure), including dedicated lab environments and Pearson VUE certification pathway.",
-    image: "/microsoft-ai200-track.png",
+    image: "/microsoft-ai-200.png",
     tags: ["Microsoft AI-200", "Azure AI", "Cloud Solutions", "AppFactory"],
     icon: HiChip,
     links: [

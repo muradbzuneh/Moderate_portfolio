@@ -181,7 +181,7 @@ export const projects: ProjectItem[] = [
     tech: ["React", "NextJS", "Express", "Neon", "Tailwind CSS"],
     github: "https://github.com/muradbzuneh/Estud",
     live: "https://bekise.vercel.app/",
-    image: "/Bekise-banner.png",
+    image: "/Bekise -banner.png",
     theme: {
       accent: "#3b82f6",
       accentSecondary: "#f97316",

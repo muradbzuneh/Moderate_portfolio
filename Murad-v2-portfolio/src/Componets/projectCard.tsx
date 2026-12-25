@@ -132,13 +132,6 @@ const ProjectCard = ({
           >
             {projectNumber}
           </span>
-
-          <span
-            style={{ backgroundColor: activeTheme.badgeBg }}
-            className="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-medium text-slate-200 border border-white/15 backdrop-blur-md opacity-85 group-hover:opacity-100 transition-opacity"
-          >
-            Click to focus
-          </span>
         </div>
 
         {/* Preview Footer */}
