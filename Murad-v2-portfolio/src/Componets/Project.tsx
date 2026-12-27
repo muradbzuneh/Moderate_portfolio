@@ -106,7 +106,7 @@ const Projects = () => {
               style={{
                 backgroundImage: `linear-gradient(to right, ${activeTheme.accent}, ${activeTheme.accentSecondary})`,
               }}
-              className="w-20 h-1.5 rounded-full mx-auto mb-3 transition-all duration-500"
+              className="w-10 h-1.5 rounded-full mx-auto mb-3 transition-all duration-500"
             />
             <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
               Production web applications with full-stack architecture and live deployments
@@ -239,7 +239,7 @@ const Projects = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={() => setSelectedProject(null)}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4"
+            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/75 backdrop-blur-sm p-2"
             role="dialog"
             aria-modal="true"
             aria-labelledby="project-modal-title"
@@ -258,7 +258,7 @@ const Projects = () => {
                   ? selectedProject.theme.borderDark
                   : selectedProject.theme.borderLight,
               }}
-              className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl border shadow-2xl"
+              className="relative w-100px max-w-xl max-h-[50vh] overflow-y-auto rounded-2xl border shadow-2xl"
             >
               <button
                 type="button"
@@ -277,7 +277,7 @@ const Projects = () => {
                 <img
                   src={selectedProject.image}
                   alt={selectedProject.title}
-                  className="h-full w-full object-cover brightness-[0.95] contrast-[1.04]"
+                  className="h-80 w-100 object-cover brightness-[0.95] contrast-[1.04]"
                 />
                 <div
                   style={{

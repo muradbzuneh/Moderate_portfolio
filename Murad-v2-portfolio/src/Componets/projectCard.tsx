@@ -113,7 +113,7 @@ const ProjectCard = ({
           <img
             src={image}
             alt={`${title} preview`}
-            className="h-full w-full object-cover brightness-[0.95] contrast-[1.04] transition-transform duration-700 group-hover:scale-105"
+            className="h-40 w-60 object-cover brightness-[0.95] contrast-[1.04] transition-transform duration-700 group-hover:scale-105"
           />
           <div
             style={{
@@ -197,7 +197,7 @@ const ProjectCard = ({
         <img
           src={image}
           alt={`${title} featured screenshot`}
-          className="h-full w-full object-cover brightness-[0.95] contrast-[1.04] transition-transform duration-700 group-hover:scale-105"
+          className="h-20 w-10 object-cover brightness-[0.95] contrast-[1.04] transition-transform duration-700 group-hover:scale-105"
         />
         <div
           style={{
@@ -308,6 +308,7 @@ const ProjectCard = ({
           )}
         </div>
       </div>
+      
     </motion.article>
   );
 };
