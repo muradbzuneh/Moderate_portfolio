@@ -1,18 +1,16 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useEffect, useRef } from "react";
+
+gsap.registerPlugin(ScrollTrigger);
 
 type RevealProps = {
   children: React.ReactNode;
   className?: string;
   delay?: number;
   direction?: "up" | "left" | "right";
-};
-
-const hiddenTransform = {
-  up: "translate-y-5",
-  left: "translate-x-5",
-  right: "-translate-x-5",
 };
 
 export function Reveal({
@@ -22,34 +20,43 @@ export function Reveal({
   direction = "up",
 }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisible(true);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.1, rootMargin: "0px 0px -32px 0px" }
-    );
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
 
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
+    const fromOffset =
+      direction === "up"
+        ? { y: 24, x: 0 }
+        : direction === "left"
+          ? { x: 24, y: 0 }
+          : { x: -24, y: 0 };
+
+    const ctx = gsap.context(() => {
+      gsap.from(el, {
+        ...fromOffset,
+        opacity: 0,
+        duration: 0.7,
+        delay: delay / 1000,
+        ease: "power3.out",
+        clearProps: "transform,opacity",
+        scrollTrigger: {
+          trigger: el,
+          start: "top 88%",
+          once: true,
+        },
+      });
+    }, el);
+
+    return () => ctx.revert();
+  }, [delay, direction]);
 
   return (
-    <div
-      ref={ref}
-      style={{ transitionDelay: `${delay}ms` }}
-      className={`transition-all duration-500 ease-out will-change-transform motion-reduce:translate-x-0 motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${
-        visible ? "translate-x-0 translate-y-0 opacity-100" : `${hiddenTransform[direction]} opacity-0`
-      } ${className}`}
-    >
+    <div ref={ref} className={className}>
       {children}
     </div>
   );
