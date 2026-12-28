@@ -6,6 +6,7 @@ export type Project = {
   highlights: string[];
   tech: string[];
   image: string;
+  gallery?: string[];
   github: string;
   live?: string;
   accent: "cyan" | "amber" | "rose" | "teal";
@@ -24,6 +25,7 @@ export const featuredProjects: Project[] = [
     ],
     tech: ["React", "TypeScript", "Neon", "Express", "Tailwind CSS"],
     image: "/proshe-night-logo.jpg",
+    gallery: ["/proshe-night-logo.jpg", "/proshe-light-mode.jpg"],
     github: "https://github.com/muradbzuneh/proshe_app",
     live: "https://proshe-app.vercel.app/",
     accent: "cyan"
@@ -40,6 +42,7 @@ export const featuredProjects: Project[] = [
     ],
     tech: ["React", "Express", "PostgreSQL", "Tailwind CSS"],
     image: "/cosmot-banner.png",
+    gallery: ["/cosmot-banner.png", "/cosmot-logo-dark.png", "/cosmot-logo-light.png"],
     github: "https://github.com/muradbzuneh/codeAlpha_Cosmot_app",
     live: "https://cosmot-app.vercel.app",
     accent: "amber"
@@ -56,6 +59,7 @@ export const featuredProjects: Project[] = [
     ],
     tech: ["React", "TypeScript", "TanStack Query", "Better Auth", "Express", "Docker"],
     image: "/enj-mobile-view.jpg",
+    gallery: ["/enj-mobile-view.jpg", "/enj.jpg", "/enj-emojt.png"],
     github: "https://github.com/muradbzuneh/codeAlpha-Enj",
     live: "https://code-alpha-enj-web.vercel.app/",
     accent: "rose"
@@ -109,6 +113,7 @@ export const additionalProjects: Project[] = [
     ],
     tech: ["React", "NextJS", "Express", "Neon", "Tailwind CSS"],
     image: "/Bekise -banner.png",
+    gallery: ["/Bekise -banner.png", "/estud-banner.jpg", "/estud-dashboard.jpg"],
     github: "https://github.com/muradbzuneh/Estud",
     live: "https://bekise.vercel.app/",
     accent: "cyan"

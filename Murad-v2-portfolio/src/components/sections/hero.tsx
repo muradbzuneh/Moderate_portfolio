@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import gsap from "gsap";
-import { ArrowDown, ArrowUpRight, DownloadSimple } from "@phosphor-icons/react";
+import { ArrowUpRight, DownloadSimple } from "@phosphor-icons/react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { GitHubContributions } from "@/components/sections/github-contributions";
 
@@ -69,7 +69,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative z-10 grid min-h-[calc(100svh-4rem)] scroll-mt-16 items-center gap-10 py-20 lg:grid-cols-[.92fr_1.08fr] lg:gap-12 lg:py-20"
+      className="relative z-10 grid min-h-[calc(100svh-4rem)] scroll-mt-16 items-center gap-10 py-14 sm:py-20 lg:grid-cols-[.92fr_1.08fr] lg:gap-12 lg:py-20"
     >
       {showThree && <HeroThreeScene onComplete={handleThreeComplete} />}
 
@@ -85,12 +85,12 @@ export function Hero() {
           Available for full-stack &amp; freelance roles
         </div>
 
-        <h1 className="mt-5 max-w-3xl font-display text-4xl font-bold leading-[1.02] tracking-[-0.05em] text-slate-950 sm:text-6xl xl:text-7xl dark:text-white">
+        <h1 className="mt-5 max-w-3xl font-display text-4xl font-bold leading-[1.04] tracking-[-0.05em] text-slate-950 sm:text-6xl xl:text-7xl dark:text-white">
           Full-stack products built for{" "}
           <span className="text-amber-600 dark:text-amber-400">speed, clarity</span>, and scale.
         </h1>
 
-        <p className="mt-6 max-w-xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8 dark:text-slate-300">
+        <p className="mt-5 max-w-xl text-base leading-7 text-slate-600 sm:mt-6 sm:text-lg sm:leading-8 dark:text-slate-300">
           I&apos;m <strong className="font-semibold text-slate-950 dark:text-white">Murad Bzuneh</strong> — a
           Software Engineering student &amp; full-stack developer shipping production web apps with React,
           Next.js, TypeScript, Node.js, and PostgreSQL.
@@ -110,18 +110,12 @@ export function Hero() {
           >
             Download CV <DownloadSimple size={16} weight="bold" />
           </a>
-          <a
-            href="/#projects"
-            className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-amber-500 hover:text-amber-700 dark:border-white/15 dark:text-slate-100 dark:hover:border-amber-400 dark:hover:text-amber-300"
-          >
-            Explore projects <ArrowDown size={16} weight="bold" />
-          </a>
         </div>
       </div>
 
       <div
         ref={cardRef}
-        className={`relative z-10 w-full min-w-0 ${introDone ? "" : "opacity-0"}`}
+        className={`relative z-10 hidden w-full min-w-0 lg:block ${introDone ? "" : "opacity-0"}`}
       >
         <GitHubContributions />
       </div>
