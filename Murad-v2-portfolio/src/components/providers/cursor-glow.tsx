@@ -44,7 +44,7 @@ export function CursorGlow() {
     <div
       ref={glowRef}
       aria-hidden="true"
-      className="cursor-glow pointer-events-none fixed inset-0 z-30 opacity-75 transition-opacity duration-500"
+      className="cursor-glow pointer-events-none fixed inset-0 z-20 opacity-85 transition-opacity duration-300 dark:mix-blend-screen"
     />
   );
 }

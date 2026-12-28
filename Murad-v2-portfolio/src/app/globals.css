@@ -19,10 +19,10 @@ body { min-width: 320px; font-family: var(--font-sans), system-ui, sans-serif; }
 .cursor-glow {
   --cursor-x: 60vw;
   --cursor-y: 35vh;
-  background: radial-gradient(560px circle at var(--cursor-x) var(--cursor-y), rgba(217, 119, 6, 0.10), rgba(245, 158, 11, 0.04) 42%, transparent 72%);
+  background: radial-gradient(250px circle at var(--cursor-x) var(--cursor-y), rgba(217, 119, 6, 0.16), rgba(245, 158, 11, 0.06) 38%, transparent 68%);
 }
 .dark .cursor-glow {
-  background: radial-gradient(620px circle at var(--cursor-x) var(--cursor-y), rgba(245, 158, 11, 0.14), rgba(251, 191, 36, 0.05) 42%, transparent 72%);
+  background: radial-gradient(280px circle at var(--cursor-x) var(--cursor-y), rgba(245, 158, 11, 0.22), rgba(251, 191, 36, 0.08) 38%, transparent 68%);
 }
 
 .journey-vertical-active {
