@@ -1,5 +1,6 @@
 import { Reveal } from "@/components/providers/reveal";
 import { SectionHeading } from "@/components/sections/section-heading";
+import { Skills } from "@/components/sections/skills";
 
 export function About() {
   return (
@@ -10,6 +11,7 @@ export function About() {
         <Reveal delay={80}><article className="surface-card h-full"><p className="surface-number">02</p><h3>Structured systems</h3><p>TypeScript, APIs, relational and NoSQL data, and repeatable development workflows.</p></article></Reveal>
         <Reveal delay={160}><article className="surface-card h-full"><p className="surface-number">03</p><h3>Reliable delivery</h3><p>Well-structured software that aims to solve real problems and create measurable value.</p></article></Reveal>
       </div>
+      <Skills />
     </section>
   );
 }

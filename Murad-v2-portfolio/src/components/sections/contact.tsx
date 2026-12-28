@@ -42,7 +42,7 @@ export function Contact() {
           </div>
         </div>
 
-        <SocialLinks size={18} buttonSize="size-11" />
+        <SocialLinks size={18} showLabels />
       </div>
       </Reveal>
     </section>
