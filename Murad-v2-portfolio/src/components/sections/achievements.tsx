@@ -11,8 +11,8 @@ export function Achievements() {
     <section id="achievements" className="scroll-mt-24 border-t border-slate-200 py-24 dark:border-white/10">
       <SectionHeading
         eyebrow="04 / Achievements & certifications"
-        title="Milestones, hackathon wins, and verified engineering tracks."
-        copy="Selected awards and certifications including the THRIVE Hackathon 1st place win, CodeAlpha 3-month internship, and Microsoft AI-200."
+        title="Hackathon wins, certifications, and active learning tracks."
+        copy="Includes the THRIVE Hackathon 1st place win, Android Development certificate, and the in-progress Microsoft AI-200 track."
       />
 
       <div className="mt-12 grid gap-5 md:grid-cols-3">

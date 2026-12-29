@@ -11,8 +11,8 @@ export function Experience() {
     <section id="experience" className="scroll-mt-24 border-t border-slate-200 py-24 dark:border-white/10">
       <SectionHeading
         eyebrow="02 / Experience & learning journey"
-        title="From foundational engineering to shipping production systems."
-        copy="A live progression of full-stack internship work, independent product builds, and active cloud AI specialisation."
+        title="Education, internship, and independent engineering builds."
+        copy="Software Engineering studies at Wollo University alongside a CodeAlpha full-stack internship, client delivery, and the active Microsoft AI-200 track."
       />
 
       <JourneyTimeline entries={mainEntries} />

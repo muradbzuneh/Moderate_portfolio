@@ -3,11 +3,26 @@ import "@/app/globals.css";
 import { SiteShell } from "@/components/layout/site-shell";
 
 export const metadata: Metadata = {
-  title: "Murad Bzuneh — Full-stack engineer",
-  description: "Portfolio of Murad Bzuneh, a full-stack engineer building thoughtful web and mobile products.",
-  metadataBase: new URL("https://moderate-portfolio-jo13.vercel.app")
+  title: "Murad Bzuneh — Junior Full-Stack Developer",
+  description:
+    "Portfolio of Murad Bzuneh, a Software Engineering student and Junior Full-Stack Developer building web products with React, Next.js, TypeScript, Node.js, and PostgreSQL.",
+  metadataBase: new URL("https://muradbzuneh.tech"),
+  openGraph: {
+    title: "Murad Bzuneh — Junior Full-Stack Developer",
+    description:
+      "Software Engineering student at Wollo University (Kombolcha, Ethiopia · UTC+3) building full-stack web products with React, Next.js, TypeScript, Node.js, and PostgreSQL.",
+    url: "https://muradbzuneh.tech",
+    siteName: "Murad Bzuneh Portfolio",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" suppressHydrationWarning><body><SiteShell>{children}</SiteShell></body></html>;
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <body>
+        <SiteShell>{children}</SiteShell>
+      </body>
+    </html>
+  );
 }

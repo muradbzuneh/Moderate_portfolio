@@ -13,7 +13,7 @@ type LiveDemoFrameProps = {
 
 export function LiveDemoFrame({ title, image, gallery, live }: LiveDemoFrameProps) {
   const images = gallery && gallery.length > 0 ? gallery.slice(0, 3) : [image];
-  const [view, setView] = useState<"live" | "image">(live ? "live" : "image");
+  const [view, setView] = useState<"live" | "image">("image");
   const [device, setDevice] = useState<"desktop" | "mobile">("desktop");
   const [activeSlide, setActiveSlide] = useState(0);
   const [paused, setPaused] = useState(false);

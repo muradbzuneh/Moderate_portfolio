@@ -90,7 +90,7 @@ export function GitHubContributions() {
         <div className="flex items-center gap-3.5">
           <div className="relative size-12 shrink-0 overflow-hidden rounded-full border border-slate-200 bg-slate-100 dark:border-white/15 dark:bg-slate-800">
             <Image
-              src="/hero.png"
+              src="/hero-avatar.jpg"
               alt="Murad Bzuneh"
               fill
               sizes="48px"
@@ -105,12 +105,12 @@ export function GitHubContributions() {
               href={`https://github.com/${GITHUB_USERNAME}`}
               target="_blank"
               rel="noreferrer"
-              className="text-xs font-semibold text-amber-700 transition-colors hover:text-amber-500 dark:text-amber-400 dark:hover:text-amber-300"
+              className="text-xs font-semibold text-amber-800 transition-colors hover:text-amber-600 dark:text-amber-400 dark:hover:text-amber-300"
             >
               @{GITHUB_USERNAME}
             </a>
-            <p className="mt-0.5 truncate text-xs italic text-slate-500 dark:text-slate-400">
-              &ldquo;Debugging my way to better code.&rdquo;
+            <p className="mt-0.5 truncate text-xs text-slate-600 dark:text-slate-400">
+              Full-stack web · TypeScript, Next.js &amp; PostgreSQL
             </p>
           </div>
         </div>
@@ -136,7 +136,11 @@ export function GitHubContributions() {
             gridTemplateColumns: `repeat(${weeks.length}, minmax(0, 1fr))`,
           }}
           role="img"
-          aria-label="GitHub contribution activity over the last year"
+          aria-label={
+            total !== null
+              ? `GitHub contribution activity: ${total.toLocaleString()} contributions in the last year`
+              : "GitHub contribution activity over the last year"
+          }
         >
           {weeks.map((week, weekIndex) =>
             week.map((day, dayIndex) => {
@@ -146,20 +150,15 @@ export function GitHubContributions() {
                 : `${day.count} contribution${day.count === 1 ? "" : "s"} on ${formatDate(day.date)}`;
 
               return (
-                <button
+                <span
                   key={`${day.date}-${weekIndex}-${dayIndex}`}
-                  type="button"
-                  disabled={isPlaceholder}
                   title={label}
-                  aria-label={label}
                   onMouseEnter={() => !isPlaceholder && setHoveredDay(day)}
                   onMouseLeave={() => setHoveredDay(null)}
-                  onFocus={() => !isPlaceholder && setHoveredDay(day)}
-                  onBlur={() => setHoveredDay(null)}
                   className={`block aspect-square w-full min-h-[7px] rounded-[2px] transition-all duration-150 ${
                     isPlaceholder
                       ? ""
-                      : "cursor-pointer hover:z-10 hover:scale-125 hover:ring-2 hover:ring-amber-400 focus:z-10 focus:scale-125 focus:outline-none focus:ring-2 focus:ring-amber-400"
+                      : "hover:z-10 hover:scale-125 hover:ring-2 hover:ring-amber-400"
                   } ${levelClasses[day.level]}`}
                 />
               );

@@ -10,7 +10,7 @@ export function Projects() {
       <SectionHeading
         eyebrow="03 / Selected work"
         title="Three products, three different systems to think through."
-        copy="Each project opens into a focused case-study page with only the details currently supported by the project record."
+        copy="Selected builds across client delivery, fintech prototyping, and e-commerce — each with architecture notes, source code, and a live deployment."
       />
       <div className="mt-12 grid gap-5">
         {featuredProjects.map((project, index) => (

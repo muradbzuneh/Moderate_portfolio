@@ -60,9 +60,14 @@ export function ProjectCard({ project, index, layout = "grid" }: ProjectCardProp
         <div className="flex flex-1 flex-col justify-between p-6 sm:p-7">
           <div>
             <div className="flex items-center justify-between gap-4">
-              <span className="font-mono text-xs font-semibold tracking-wider text-slate-400 dark:text-slate-500">
-                {numberLabel}
-              </span>
+              <div className="flex items-center gap-2.5">
+                <span className="font-mono text-xs font-semibold tracking-wider text-slate-400 dark:text-slate-500">
+                  {numberLabel}
+                </span>
+                <span className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-[11px] font-semibold text-slate-700 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-300">
+                  {project.status}
+                </span>
+              </div>
               <div className="flex items-center gap-2.5 text-slate-500 dark:text-slate-400">
                 <a
                   href={project.github}
